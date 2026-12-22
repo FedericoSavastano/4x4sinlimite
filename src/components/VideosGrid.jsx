@@ -3,6 +3,9 @@ import React from "react";
 function VideosGrid() {
   const videos = [
     {
+      src: "https://www.youtube.com/embed/Doa3SpHYI28?si=j47lFKc_6jvSF79J",
+    },
+    {
       src: "https://www.youtube.com/embed/TZgDTTQK4cU?si=7KZKLlcAWyJP2tKz",
     },
     {
@@ -37,12 +40,6 @@ function VideosGrid() {
     },
     {
       src: "https://www.youtube.com/embed/kQkBb-1YemU?si=lYEXn7CxHR2NrZfo",
-    },
-    {
-      src: "https://www.youtube.com/embed/H7zJHtQM4y0?si=2DgJucSD3_tu0DAz",
-    },
-    {
-      src: "https://www.youtube.com/embed/axunSOv3Gn4?si=AnBQmtARzDba1s7N",
     },
     {
       src: "https://www.youtube.com/embed/MN-DIzh9eug?si=AjDKFOX-VLVXk-Ku",
