@@ -12,9 +12,6 @@ function VideosGrid() {
       src: "https://www.youtube.com/embed/-vCmGxlw4V0?si=s4ZNtww2B5PW23Ic",
     },
     {
-      src: "https://www.youtube.com/embed/EPA81mhVPgg?si=iaiO7Kgrp38hiCPp",
-    },
-    {
       src: "https://www.youtube.com/embed/JT032kSibe0?si=hSrpGzKWruSzreMH",
     },
     {
@@ -25,18 +22,6 @@ function VideosGrid() {
     },
     {
       src: "https://www.youtube.com/embed/uAA0cmEr9Zg?si=teT0ht2kQorrVPhZ",
-    },
-    {
-      src: "https://www.youtube.com/embed/m9ON7BixoJc?si=8C93Nr1eZgX4HIBw",
-    },
-    {
-      src: "https://www.youtube.com/embed/vbNfbnKqZ-M?si=Q3qTDQVXoPySLiSU",
-    },
-    {
-      src: "https://www.youtube.com/embed/ernfSug1aSQ?si=W6s52wnKPUEFWstU",
-    },
-    {
-      src: "https://www.youtube.com/embed/a62GOKgoQZ4?si=oW9iP1UoWwGv_CgQ",
     },
     {
       src: "https://www.youtube.com/embed/kQkBb-1YemU?si=lYEXn7CxHR2NrZfo",
