@@ -38,12 +38,7 @@ const LogoGrid = () => {
             src: weekend,
             alt: 'Weekend',
             url: 'https://weekend.perfil.com/',
-        },
-        {
-            src: vw,
-            alt: 'VolksWagen',
-            url: 'https://www.volkswagen.com.ar/es.html',
-        },
+        }
     ];
 
     const imageSize = 120;
