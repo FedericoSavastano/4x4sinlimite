@@ -27,7 +27,7 @@ function Home({ items }) {
       </section>
 
       <section className="section">
-        <h1 className="titulo-home">Próximas Salidas</h1>
+        <h1 className="titulo-home">Próximas Salidas 2027</h1>
         <div className="salidas-container">
           {items.map((item, index) =>
             item.data[0].realizada === "no" ? (
@@ -67,7 +67,7 @@ function Home({ items }) {
       </section>
 
       <section className="section">
-        <h4 className="titulo-seccion">Cronograma Anual</h4>
+        <h4 className="titulo-seccion">Cronograma Anual 2027</h4>
         <ul>
           {items.map((item) => (
             <li key={item.data[0].url}>

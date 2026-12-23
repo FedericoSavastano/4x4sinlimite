@@ -27,9 +27,9 @@ function Travesia({ items }) {
 
             <ImagesGrid src1={data.imagen1} src2={data.imagen2}></ImagesGrid>
             <h2 className='titulo-travesia'>{data.subnombre}</h2>
-            {window.location.pathname.includes('saltacatamarca') ? (
+            {window.location.pathname.includes('catamarca') ? (
                 <>
-                    <h2>Capacidad: 10 Vehículos</h2>
+                    <h2>SOLO DIEZ LUGARES</h2>
                 </>
             ) : (
                 <></>
