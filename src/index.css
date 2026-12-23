@@ -281,6 +281,10 @@ h1 {
     font-family: 'Montserrat', serif;
 }
 
+.destacado-texto {
+    color: #C94428;
+}
+
 /* FORM */
 
 .container-contact {
