@@ -29,7 +29,7 @@ function Travesia({ items }) {
             <h2 className='titulo-travesia'>{data.subnombre}</h2>
             {window.location.pathname.includes('catamarca') ? (
                 <>
-                    <h2 color="#C94428">SOLO DIEZ LUGARES</h2>
+                    <h2 style="color: #C94428;">SOLO DIEZ LUGARES</h2>
                 </>
             ) : (
                 <></>
